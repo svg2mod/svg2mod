@@ -475,7 +475,7 @@ class Matrix:
             return Angle(math.atan2(-self.vect[2], self.vect[0]))
         if self.vect[3] != 0:
             return Angle(math.atan2(self.vect[1], self.vect[3]))
-        return 0
+        return Angle(0)
 
 
 class Path(Transformable):
